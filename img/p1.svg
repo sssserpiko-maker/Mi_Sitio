@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480" role="img" aria-labelledby="title desc">
+  <title id="title">GeForce RTX 4070 SUPER</title>
+  <desc id="desc">Ilustración de una tarjeta gráfica negra con ventiladores y detalles verde neón.</desc>
+  <defs>
+    <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#1b2430"/><stop offset="1" stop-color="#11141b"/></linearGradient>
+    <linearGradient id="card" x2="1" y2="1"><stop stop-color="#343e4a"/><stop offset="1" stop-color="#151a20"/></linearGradient>
+    <radialGradient id="fan"><stop stop-color="#39444b"/><stop offset=".58" stop-color="#171d24"/><stop offset=".61" stop-color="#b6f33b"/><stop offset=".68" stop-color="#27313a"/><stop offset="1" stop-color="#11161b"/></radialGradient>
+  </defs>
+  <rect width="640" height="480" rx="26" fill="url(#bg)"/>
+  <path d="M66 386 518 91" stroke="#b6f33b" stroke-opacity=".16" stroke-width="2"/>
+  <path d="M103 403 552 110" stroke="#62dce8" stroke-opacity=".12" stroke-width="2"/>
+  <g transform="rotate(-8 323 239)">
+    <rect x="111" y="146" width="424" height="197" rx="20" fill="#080a0e" stroke="#59636e" stroke-width="3"/>
+    <rect x="125" y="159" width="396" height="169" rx="14" fill="url(#card)"/>
+    <circle cx="224" cy="242" r="67" fill="url(#fan)" stroke="#505c64" stroke-width="3"/>
+    <circle cx="403" cy="242" r="67" fill="url(#fan)" stroke="#505c64" stroke-width="3"/>
+    <circle cx="224" cy="242" r="8" fill="#b6f33b"/><circle cx="403" cy="242" r="8" fill="#b6f33b"/>
+    <path d="M224 182v44m0 32v44m-60-60h44m32 0h44m-102-42 31 31m22 22 31 31m-84 0 31-31m22-22 31-31M403 182v44m0 32v44m-60-60h44m32 0h44m-102-42 31 31m22 22 31 31m-84 0 31-31m22-22 31-31" stroke="#98a5ac" stroke-width="4" opacity=".52"/>
+    <path d="M130 343h315v14H130z" fill="#b6f33b"/><path d="M468 343h16v33h-16z" fill="#8f9ba2"/>
+    <text x="146" y="187" fill="#f3f5f8" font-family="Arial,sans-serif" font-size="12" font-weight="700" letter-spacing="3">PIXEL FORGE  /  4070 SUPER</text>
+  </g>
+  <text x="42" y="445" fill="#b6f33b" font-family="Arial,sans-serif" font-size="13" font-weight="700" letter-spacing="4">NEXT-GEN GRAPHICS</text>
+</svg>

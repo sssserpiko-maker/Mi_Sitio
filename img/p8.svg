@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480" role="img" aria-labelledby="title desc">
+  <title id="title">Silla gamer Nova RGB</title>
+  <desc id="desc">Silla ergonómica gamer con respaldo alto, costuras lima y apoyabrazos sólidos.</desc>
+  <defs>
+    <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#241d2a"/><stop offset="1" stop-color="#11141b"/></linearGradient>
+    <linearGradient id="seat" x2="1" y2="1"><stop stop-color="#46505b"/><stop offset="1" stop-color="#1a2028"/></linearGradient>
+  </defs>
+  <rect width="640" height="480" rx="26" fill="url(#bg)"/>
+  <ellipse cx="320" cy="414" rx="170" ry="20" fill="#000" opacity=".3"/>
+  <path d="M273 85c-39 9-67 42-72 90l-12 116c-3 32 19 53 49 53h164c30 0 52-21 49-53l-12-116c-5-48-33-81-72-90-31-7-63-7-94 0Z" fill="url(#seat)" stroke="#76818b" stroke-width="4"/>
+  <path d="M263 111c16 18 98 18 114 0m-147 185c42 22 157 22 199 0" fill="none" stroke="#b6f33b" stroke-width="4" opacity=".83"/>
+  <path d="M232 162c27 11 63 17 88 17s61-6 88-17" fill="none" stroke="#68747e" stroke-width="3"/>
+  <path d="M181 244h-48c-14 0-22 9-22 22v82h35v-67h44m276-37h48c14 0 22 9 22 22v82h-35v-67h-44" fill="none" stroke="#717d87" stroke-width="13" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M320 344v50m-83 4h166m-124-1-35 22m111-22 35 22m-124-22-43-1m164 1 43-1" fill="none" stroke="#7b878e" stroke-width="12" stroke-linecap="round"/>
+  <circle cx="193" cy="418" r="10" fill="#b6f33b"/><circle cx="447" cy="418" r="10" fill="#62dce8"/>
+  <text x="42" y="445" fill="#b6f33b" font-family="Arial,sans-serif" font-size="13" font-weight="700" letter-spacing="4">COMFORT FOR THE LONG RUN</text>
+</svg>

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480" role="img" aria-labelledby="title desc">
+  <title id="title">Monitor Pulse 27 pulgadas QHD</title>
+  <desc id="desc">Monitor de gaming con una pantalla abstracta verde y violeta sobre base metálica.</desc>
+  <defs>
+    <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#241d31"/><stop offset="1" stop-color="#11141b"/></linearGradient>
+    <linearGradient id="screen" x2="1" y2="1"><stop stop-color="#284754"/><stop offset=".5" stop-color="#604f73"/><stop offset="1" stop-color="#b6f33b"/></linearGradient>
+  </defs>
+  <rect width="640" height="480" rx="26" fill="url(#bg)"/>
+  <circle cx="320" cy="223" r="195" fill="none" stroke="#62dce8" stroke-opacity=".12" stroke-width="2"/>
+  <rect x="87" y="80" width="466" height="278" rx="17" fill="#090b10" stroke="#77828c" stroke-width="4"/>
+  <rect x="101" y="94" width="438" height="250" rx="8" fill="url(#screen)"/>
+  <path d="M101 282c83-89 126-63 203-124 59-47 117-42 235 39v147H101Z" fill="#141d28" opacity=".77"/>
+  <path d="M101 292c100-71 162-65 246-4 60 43 109 40 192 3v53H101Z" fill="#b6f33b" opacity=".82"/>
+  <path d="M101 245c97-47 149-11 236-43 78-29 123-79 202-71v100c-87-15-139 44-218 50-83 6-139-43-220 9Z" fill="#62dce8" opacity=".52"/>
+  <path d="M320 358v48m-77 11h154l-35-11h-84Z" fill="#7b858c" stroke="#aab1b3" stroke-width="2"/>
+  <path d="M233 359h174" stroke="#b6f33b" stroke-width="3"/>
+  <text x="42" y="445" fill="#b6f33b" font-family="Arial,sans-serif" font-size="13" font-weight="700" letter-spacing="4">QHD  /  165 HZ  /  27 INCH</text>
+</svg>

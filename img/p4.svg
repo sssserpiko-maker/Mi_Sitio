@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480" role="img" aria-labelledby="title desc">
+  <title id="title">Mouse inalámbrico Viper Pro</title>
+  <desc id="desc">Mouse gamer ergonómico negro con sensor verde y acentos de luz cian.</desc>
+  <defs>
+    <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#18252b"/><stop offset="1" stop-color="#11141b"/></linearGradient>
+    <linearGradient id="mouse" x2="1" y2="1"><stop stop-color="#46515b"/><stop offset=".45" stop-color="#232a32"/><stop offset="1" stop-color="#11161c"/></linearGradient>
+    <radialGradient id="glow"><stop stop-color="#b6f33b" stop-opacity=".42"/><stop offset="1" stop-color="#b6f33b" stop-opacity="0"/></radialGradient>
+  </defs>
+  <rect width="640" height="480" rx="26" fill="url(#bg)"/>
+  <ellipse cx="327" cy="366" rx="167" ry="40" fill="#000" opacity=".35"/>
+  <ellipse cx="325" cy="319" rx="164" ry="115" fill="url(#glow)"/>
+  <path d="M318 99c-83 0-129 66-129 171v27c0 81 49 125 130 125s132-44 132-125v-27c0-105-48-171-133-171Z" fill="url(#mouse)" stroke="#68727b" stroke-width="4"/>
+  <path d="M318 102v129" stroke="#161c22" stroke-width="5"/>
+  <path d="M195 237h123v30H195m248 0H318v-30" fill="#252c34"/>
+  <path d="M318 115v98" stroke="#b6f33b" stroke-width="3" opacity=".8"/>
+  <rect x="305" y="139" width="26" height="48" rx="11" fill="#11161b" stroke="#59636b" stroke-width="2"/>
+  <rect x="313" y="147" width="10" height="18" rx="5" fill="#62dce8"/>
+  <path d="M221 303c35 28 69 43 97 43 31 0 65-15 101-43" fill="none" stroke="#b6f33b" stroke-width="3" opacity=".7"/>
+  <text x="42" y="445" fill="#b6f33b" font-family="Arial,sans-serif" font-size="13" font-weight="700" letter-spacing="4">LIGHTWEIGHT PRECISION</text>
+</svg>

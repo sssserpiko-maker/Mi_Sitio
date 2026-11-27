@@ -1,0 +1,82 @@
+[
+  {
+    "id": "gpu-rtx-4070",
+    "nombre": "GeForce RTX 4070 SUPER",
+    "categoria": "Componentes",
+    "precio": 649.99,
+    "stock": 5,
+    "descripcion": "Gráficos de nueva generación para jugar en alta resolución con trazado de rayos y rendimiento fluido. Una GPU lista para sesiones intensas y creación de contenido.",
+    "imagen": "./img/p1.svg",
+    "destacado": true
+  },
+  {
+    "id": "cpu-ryzen-7",
+    "nombre": "Ryzen 7 7800X3D",
+    "categoria": "Componentes",
+    "precio": 389.99,
+    "stock": 8,
+    "descripcion": "Procesador de 8 núcleos con tecnología 3D V-Cache, diseñado para ofrecer una respuesta excepcional en juegos competitivos y multitarea.",
+    "imagen": "./img/p2.svg",
+    "destacado": true
+  },
+  {
+    "id": "teclado-phantom",
+    "nombre": "Teclado Phantom 75",
+    "categoria": "Periféricos",
+    "precio": 129.99,
+    "stock": 12,
+    "descripcion": "Teclado mecánico compacto de 75% con switches lineales, iluminación RGB personalizable y construcción sólida para largas sesiones de juego.",
+    "imagen": "./img/p3.svg",
+    "destacado": true
+  },
+  {
+    "id": "mouse-viper",
+    "nombre": "Mouse Viper Pro",
+    "categoria": "Periféricos",
+    "precio": 89.99,
+    "stock": 15,
+    "descripcion": "Mouse inalámbrico ultraligero con sensor de alta precisión, forma ergonómica y batería de larga duración. Cada movimiento, exactamente donde lo necesitas.",
+    "imagen": "./img/p4.svg",
+    "destacado": false
+  },
+  {
+    "id": "monitor-27",
+    "nombre": "Monitor Pulse 27″ QHD",
+    "categoria": "Setup",
+    "precio": 429.99,
+    "stock": 6,
+    "descripcion": "Panel IPS QHD de 27 pulgadas con frecuencia de actualización de 165 Hz y respuesta rápida. Colores nítidos y movimiento suave para una ventaja visual.",
+    "imagen": "./img/p5.svg",
+    "destacado": true
+  },
+  {
+    "id": "auriculares-echo",
+    "nombre": "Auriculares Echo 7.1",
+    "categoria": "Periféricos",
+    "precio": 119.99,
+    "stock": 10,
+    "descripcion": "Audio envolvente, almohadillas cómodas y micrófono desmontable con cancelación de ruido para escuchar cada detalle y coordinar al equipo.",
+    "imagen": "./img/p6.svg",
+    "destacado": false
+  },
+  {
+    "id": "ssd-nvme",
+    "nombre": "SSD NVMe 2 TB",
+    "categoria": "Componentes",
+    "precio": 159.99,
+    "stock": 9,
+    "descripcion": "Almacenamiento NVMe de 2 TB con velocidades de lectura de hasta 7,000 MB/s. Cargas rápidas, espacio para tu biblioteca y menos tiempo esperando.",
+    "imagen": "./img/p7.svg",
+    "destacado": false
+  },
+  {
+    "id": "silla-nova",
+    "nombre": "Silla Nova RGB",
+    "categoria": "Setup",
+    "precio": 349.99,
+    "stock": 4,
+    "descripcion": "Silla ergonómica con soporte lumbar ajustable, reposabrazos regulables y acabados resistentes. Comodidad confiable para jugar, crear y trabajar.",
+    "imagen": "./img/p8.svg",
+    "destacado": false
+  }
+]

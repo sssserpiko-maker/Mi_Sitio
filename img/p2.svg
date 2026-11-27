@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480" role="img" aria-labelledby="title desc">
+  <title id="title">Procesador Ryzen 7 7800X3D</title>
+  <desc id="desc">Procesador de escritorio geométrico con contactos dorados y centro verde luminoso.</desc>
+  <defs>
+    <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#18232a"/><stop offset="1" stop-color="#11141b"/></linearGradient>
+    <linearGradient id="metal" x2="1" y2="1"><stop stop-color="#e5e9e5"/><stop offset=".48" stop-color="#8c9a9a"/><stop offset="1" stop-color="#4f5b62"/></linearGradient>
+    <linearGradient id="die" x2="1" y2="1"><stop stop-color="#c5ff5c"/><stop offset="1" stop-color="#488d55"/></linearGradient>
+  </defs>
+  <rect width="640" height="480" rx="26" fill="url(#bg)"/>
+  <circle cx="320" cy="235" r="188" fill="none" stroke="#62dce8" stroke-opacity=".12" stroke-width="2"/>
+  <circle cx="320" cy="235" r="155" fill="none" stroke="#b6f33b" stroke-opacity=".25" stroke-dasharray="4 12" stroke-width="2"/>
+  <g transform="rotate(8 320 235)">
+    <rect x="157" y="87" width="326" height="296" rx="23" fill="#090c10" stroke="#77848a" stroke-width="3"/>
+    <rect x="173" y="102" width="294" height="263" rx="17" fill="url(#metal)"/>
+    <rect x="214" y="143" width="212" height="181" rx="12" fill="#1b2628" stroke="#394547" stroke-width="5"/>
+    <rect x="237" y="166" width="166" height="135" rx="8" fill="url(#die)"/>
+    <path d="M259 188h122v91H259z" fill="#182323" opacity=".9"/>
+    <text x="320" y="222" fill="#b6f33b" text-anchor="middle" font-family="Arial,sans-serif" font-size="14" font-weight="700">RYZEN</text>
+    <text x="320" y="256" fill="#f3f5f8" text-anchor="middle" font-family="Arial,sans-serif" font-size="27" font-weight="800">7</text>
+    <text x="320" y="278" fill="#a9b5b1" text-anchor="middle" font-family="Arial,sans-serif" font-size="10" letter-spacing="2">7800X3D</text>
+    <g fill="#e1bd6b"><circle cx="194" cy="124" r="3"/><circle cx="446" cy="124" r="3"/><circle cx="194" cy="343" r="3"/><circle cx="446" cy="343" r="3"/></g>
+  </g>
+  <text x="42" y="445" fill="#b6f33b" font-family="Arial,sans-serif" font-size="13" font-weight="700" letter-spacing="4">8-CORE PERFORMANCE</text>
+</svg>

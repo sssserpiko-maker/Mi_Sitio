@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="es" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Conversemos sobre tu setup, compatibilidad o el siguiente upgrade gamer.">
+  <meta name="theme-color" content="#0b0d12">
+  <link rel="manifest" href="./manifest.json">
+  <link rel="apple-touch-icon" href="./icons/icon-192.png">
+  <title>Contacto | Pixel Forge</title>
+  <link rel="stylesheet" href="./css/variables.css">
+  <link rel="stylesheet" href="./css/base.css">
+  <link rel="stylesheet" href="./css/components.css">
+  <link rel="stylesheet" href="./css/pages.css">
+  <script src="./js/main.js" defer></script>
+  <script src="./js/contacto.js" defer></script>
+</head>
+<body>
+  <header class="site-header"><div class="container header-inner">
+    <a class="brand" href="./index.html" aria-label="Pixel Forge, inicio"><span class="brand-mark">PF</span><span>PIXEL<span class="brand-accent">FORGE</span></span></a>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="Abrir menú"><span></span><span></span><span></span></button>
+    <nav class="primary-nav" id="primary-nav" aria-label="Navegación principal"><a class="nav-link" href="./index.html">Inicio</a><a class="nav-link" href="./catalogo.html">Catálogo</a><a class="nav-link is-active" href="./contacto.html">Contacto</a><a class="nav-cart" href="./carrito.html">Carrito <span class="cart-count" aria-label="0 productos">0</span></a><button class="theme-toggle" type="button" aria-label="Cambiar a modo claro" title="Cambiar tema"><span class="theme-icon" aria-hidden="true">☼</span></button></nav>
+  </div></header>
+  <main class="container page-main">
+    <div class="page-heading"><p class="eyebrow">Estamos para ayudarte</p><h1>Hablemos de tu <span class="text-gradient">setup.</span></h1><p>¿Tienes dudas de compatibilidad o buscas una recomendación? Escríbenos.</p></div>
+    <div class="contact-layout">
+      <aside class="contact-aside"><span class="contact-aside-icon" aria-hidden="true">⌁</span><h2>Juntos, cada frame cuenta.</h2><p>Cuéntanos qué estás armando y te ayudamos a encontrar el equipo ideal para jugar a tu manera.</p><div class="contact-detail"><span>✦</span><span>Asesoría personalizada<br><small>Te respondemos lo antes posible</small></span></div><div class="contact-detail"><span>◷</span><span>Atención gamer<br><small>De jugador a jugador</small></span></div></aside>
+      <form class="contact-form" id="contact-form" novalidate>
+        <div class="form-row"><div class="form-field"><label for="name">Nombre</label><input id="name" name="name" type="text" autocomplete="name" required minlength="2" aria-describedby="name-error"><small class="field-error" id="name-error"></small></div><div class="form-field"><label for="email">Correo electrónico</label><input id="email" name="email" type="email" autocomplete="email" required aria-describedby="email-error"><small class="field-error" id="email-error"></small></div></div>
+        <div class="form-field"><label for="subject">Asunto</label><input id="subject" name="subject" type="text" required minlength="3" aria-describedby="subject-error"><small class="field-error" id="subject-error"></small></div>
+        <div class="form-field"><label for="message">Mensaje</label><textarea id="message" name="message" rows="5" required minlength="20" aria-describedby="message-error" placeholder="Cuéntanos qué necesitas (mínimo 20 caracteres)"></textarea><small class="field-error" id="message-error"></small></div>
+        <div class="form-submit"><button class="button button-primary" type="submit">Enviar mensaje <span aria-hidden="true">↗</span></button><p class="form-feedback" id="form-feedback" role="status" aria-live="polite"></p></div>
+      </form>
+    </div>
+  </main>
+  <footer class="site-footer"><div class="container footer-inner"><a class="brand" href="./index.html"><span class="brand-mark">PF</span><span>PIXEL<span class="brand-accent">FORGE</span></span></a><p>Hardware para jugar sin límites.</p><span class="footer-copy">© <span data-current-year></span> Pixel Forge</span></div></footer>
+</body>
+</html>

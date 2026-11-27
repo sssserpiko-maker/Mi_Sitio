@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="es" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Explora componentes, periféricos y accesorios para tu setup gamer.">
+  <meta name="theme-color" content="#0b0d12">
+  <link rel="manifest" href="./manifest.json">
+  <link rel="apple-touch-icon" href="./icons/icon-192.png">
+  <title>Catálogo | Pixel Forge</title>
+  <link rel="stylesheet" href="./css/variables.css">
+  <link rel="stylesheet" href="./css/base.css">
+  <link rel="stylesheet" href="./css/components.css">
+  <link rel="stylesheet" href="./css/pages.css">
+  <script src="./js/main.js" defer></script>
+  <script src="./js/catalogo.js" defer></script>
+</head>
+<body>
+  <header class="site-header"><div class="container header-inner">
+    <a class="brand" href="./index.html" aria-label="Pixel Forge, inicio"><span class="brand-mark">PF</span><span>PIXEL<span class="brand-accent">FORGE</span></span></a>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="Abrir menú"><span></span><span></span><span></span></button>
+    <nav class="primary-nav" id="primary-nav" aria-label="Navegación principal"><a class="nav-link" href="./index.html">Inicio</a><a class="nav-link is-active" href="./catalogo.html">Catálogo</a><a class="nav-link" href="./contacto.html">Contacto</a><a class="nav-cart" href="./carrito.html">Carrito <span class="cart-count" aria-label="0 productos">0</span></a><button class="theme-toggle" type="button" aria-label="Cambiar a modo claro" title="Cambiar tema"><span class="theme-icon" aria-hidden="true">☼</span></button></nav>
+  </div></header>
+  <main class="container page-main">
+    <div class="page-heading"><p class="eyebrow">El arsenal completo</p><h1>Catálogo <span class="text-gradient">gamer.</span></h1><p>Encuentra el upgrade perfecto para tu próxima partida.</p></div>
+    <section class="catalog-layout" aria-label="Productos y filtros">
+      <aside class="filter-panel">
+        <div class="filter-heading"><h2>Filtros</h2><button class="text-button" id="clear-filters" type="button">Limpiar</button></div>
+        <label class="field-label" for="search-input">Buscar producto</label>
+        <div class="search-wrap"><span aria-hidden="true">⌕</span><input id="search-input" type="search" placeholder="Ej. teclado, RTX…" autocomplete="off"></div>
+        <fieldset class="filter-group"><legend class="field-label">Categoría</legend><label class="check-option"><input type="radio" name="category" value="" checked><span>Todas</span></label><label class="check-option"><input type="radio" name="category" value="Componentes"><span>Componentes</span></label><label class="check-option"><input type="radio" name="category" value="Periféricos"><span>Periféricos</span></label><label class="check-option"><input type="radio" name="category" value="Setup"><span>Setup</span></label></fieldset>
+        <div class="filter-group"><label class="field-label" for="price-range">Precio máximo <strong id="price-value">$2,500</strong></label><input id="price-range" type="range" min="50" max="2500" step="50" value="2500"></div>
+      </aside>
+      <div class="catalog-results">
+        <div class="results-toolbar"><p id="results-count" aria-live="polite">Cargando productos…</p><label class="sort-control" for="sort-select">Ordenar por <select id="sort-select"><option value="featured">Destacados</option><option value="price-asc">Precio: menor a mayor</option><option value="price-desc">Precio: mayor a menor</option><option value="name">Nombre: A–Z</option></select></label></div>
+        <div class="product-grid catalog-product-grid" id="catalog-products" aria-live="polite"></div>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer"><div class="container footer-inner"><a class="brand" href="./index.html"><span class="brand-mark">PF</span><span>PIXEL<span class="brand-accent">FORGE</span></span></a><p>Hardware para jugar sin límites.</p><span class="footer-copy">© <span data-current-year></span> Pixel Forge</span></div></footer>
+</body>
+</html>
